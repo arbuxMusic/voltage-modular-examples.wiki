@@ -7,7 +7,7 @@ This module example includes:
 
 ![an image of the the running GetBinaryResourceImage module](images/GetBinaryResourceImage/GetBinaryResourceImage.jpg)
 
-## GetBinaryResourceImage.vmod
+## Example breakdown
 
 Items of interest:
 
@@ -22,7 +22,7 @@ This file is the image to be displayed in this example.
 This file is referenced in the Module's *Extra Resources* property. This property is used to add any media items in to the built VoltageModule.
 While generally less efficient, I tend to use PNG files for images as they honour transparency.
 
-### Module Design
+### Module Design - GetBinaryResourceImage
 
 The module design has a canvas control (canvas1).
 
