@@ -52,7 +52,7 @@ If a Canvas_Painting notification is received for the canvas1 component, a repai
 The declaration for myImage exists here to load the image.
 Why don't I initialise the image here? If the image load has an exception (e.g. missing resource), I don't want the module to fail.
 
-### User area - GetImageResource
+### User area - GetImageResource method
 
 This function is the important one for this example. This function takes the full resource name (including any file extension name) and returns the loaded image.
 This is a three stage function:
@@ -60,7 +60,7 @@ This is a three stage function:
 - Convert the ByteBuffer into an InputStream so that ImageIO can process items
 - Read the image using Java's ImageIO class
 
-### User area - PaintCanvas
+### User area - PaintCanvas method
 
 This function demonstates an example of drawing the image loaded from the resources onto a canvas.
 The function draws a border (the g.drawRect statement) and a centered image.
