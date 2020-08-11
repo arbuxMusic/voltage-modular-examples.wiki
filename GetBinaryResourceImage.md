@@ -47,7 +47,7 @@ The module loads in its image on startup (recommended for performance reasons) i
 
 If a Canvas_Painting notification is received for the canvas1 component, a repaint of the canvas is requested by calling the PaintCanvas() method.
 
-### User area - myImage declaration
+### User area - myImage field declaration
 
 The declaration for myImage exists here to load the image.
 Why don't I initialise the image here? If the image load has an exception (e.g. missing resource), I don't want the module to fail.
