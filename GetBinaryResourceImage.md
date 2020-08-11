@@ -5,7 +5,7 @@ This module example includes:
 - Loading an image using VoltageModule's GetBinaryResource(resourceName) method
 - Basic manual canvas painting - rectangle & image
 
-![an image of the the running GetBinaryResourceImage module](images/GetBinaryResourceImage.jpg)
+![an image of the the running GetBinaryResourceImage module](../images/GetBinaryResourceImage/GetBinaryResourceImage.jpg)
 
 ## GetBinaryResourceImage.vmod
 
