@@ -2,6 +2,9 @@ Welcome to the voltage-modular-examples wiki!
 
 This repo provides additional example sample modules for use in [Cherry Audio's](https://cherryaudio.com/) [Voltage Modular 2](https://cherryaudio.com/voltage-modular).
 
+To view the examples, clone the repository to your local machine and review the modules in each folder.
+The examples will need [Voltage Module Designer](https://cherryaudio.com/voltage-module-designer) to be installed. At the time of writing, the Personal license is free for development and personal use of modules whereas to sell modules you'll need to purchase the Commercial License - also available at the [Cherry Audio](https://cherryaudio.com/) site.
+
 This site is not affiliated with Cherry Audio. The example code is provided here under the MIT license.
 
 |Example|Description|
