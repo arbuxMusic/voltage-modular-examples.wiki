@@ -9,5 +9,6 @@ This code repository & wiki is not affiliated with Cherry Audio. The example cod
 
 |Example|Description|
 |-------|-----------|
+|[[File, Drag and Drop]]|[[Allow Drag & Drop, File Open and File Save functionality in your module]]
 |[[GetBinaryResourceImage]]|Load in an image using the VoltageModule's GetBinaryResource method for display on a canvas|
 
