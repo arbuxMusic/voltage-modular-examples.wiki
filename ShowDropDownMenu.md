@@ -1,5 +1,7 @@
 Provides example code on how to handle drop down menus.
 
+![an image of the the running ShowDropDownMenu module](images/ShowDropDownMenu/ShowDropDownMenu.jpg)
+
 ## Setting up the control to accept mouse events
 
 Voltage Module controls can be set to accept mouse notifications through the "Wants Mouse Notifications" on the control.
