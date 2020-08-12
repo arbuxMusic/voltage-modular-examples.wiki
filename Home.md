@@ -11,4 +11,4 @@ This code repository & wiki is not affiliated with Cherry Audio. The example cod
 |-------|-----------|
 |[[File, Drag and Drop]]|Allow Drag & Drop, File Open and File Save functionality in your module|
 |[[GetBinaryResourceImage]]|Load in an image using the VoltageModule's GetBinaryResource method for display on a canvas|
-
+|[[ShowDropDownMenu]]|Enable right-click drop down menus in your module|
