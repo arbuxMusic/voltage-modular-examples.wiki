@@ -42,7 +42,7 @@ case Object_MouseMove:   // called when mouse is over an object that receives mo
            // The cursor's hotspot is the center point for the cursor.
            // In this example, if you load the image, you can see that the center point
            // is at (15px, 15px) x/y.
-           // If your cursor is a custom arrow pointing towards the upper right, your hotspot would be 0, 0
+           // If your cursor is a custom arrow pointing towards the upper left of the image, your hotspot would be 0, 0
            int hotSpotX = 15, hotSpotY = 15;
         
            // Setting a custom cursor is a two step operation:
