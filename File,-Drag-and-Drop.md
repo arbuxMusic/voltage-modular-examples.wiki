@@ -1,6 +1,8 @@
 This module shows you how to setup and receive file drag and drop events.
 The module also shows how to use the Open and Save file dialogs in a module.
 
+![an image of the the running FileSelectDragDrop module](images/FileSelectDragDrop/FileSelectDragDrop.jpg)
+
 ## File Drop
 
 If the VoltageModule is registered for file drops, dragging and dropping a file on the module will fire a File_Dropped dropped notification.
