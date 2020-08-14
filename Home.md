@@ -11,6 +11,7 @@ This code repository & wiki is not affiliated with Cherry Audio. The example cod
 
 |Example|Description|
 |-------|-----------|
+|[[ComponentEventExplorer]]|Allows you to event events firing on controls in realtime. Will help you better understand event lifecycles|
 |[[Custom Cursor]]|Shows you how to show a custom cursor when moving your mouse over a control|
 |[[File, Drag and Drop]]|Allow Drag & Drop, File Open and File Save functionality in your module|
 |[[GetBinaryResourceImage]]|Load in an image using the VoltageModule's GetBinaryResource method for display on a canvas|
