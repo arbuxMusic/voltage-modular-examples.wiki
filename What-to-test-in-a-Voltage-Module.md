@@ -23,7 +23,26 @@ TBC
 |:-:                  |---------------|--------------------------------|--------------------------------------------------|
 |:black_square_button:|Module bypass  |Does the bypass option on the module work correctly?|have you correctly implemented ProcessBypassedSample?|
 |:black_square_button:|Tooltip Text   |Does every control have appropriate tool tip text?|Have you correctly implemented GetToolTipText?|
+|:black_square_button:|Edit Values    |Does every control have appropriate edit value functionality?|Have you correctly implemented EditComponentValue?|
+|:black_square_button:|Undo Values    |Does each control change undo correctly?|Do changes to the controls create a single undo node? Are all undo nodes named correctly in the UI?|
+|:black_square_button:|Redo Values    |Does each control respond to redo correctly?|Suggestion: try saving a before/after preset and comparing the differences|
+|:black_square_button:|Reset Values   |Does each control respond to a user reset request correctly?|Have you correctly implemented the Reset notification?|
+|:black_square_button:|Randomized Values   |Does each control respond to a user randomisation request correctly?|Have you correctly implemented the Randomized notification?|
+
+.. todo: Variations, Presets
 
 ## Functionality
 
-... Does your module do what it is meant to do?
+... Does your module do what it is meant to do?\
+... Jack connect, disconnect
+
+## Performance
+
+... Does your module melt your computer when fully connected?
+... Does your module consume CPU when bypassed?
+
+## Memory handling
+
+... Is your module leaking?
+... Dispose of streams...
+... Close out timers...
