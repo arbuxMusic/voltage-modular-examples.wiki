@@ -3,6 +3,10 @@ This page lists the functionality that you should check prior to releasing a mod
 # Cherry Audio admin page
 ## Manufacturer settings
 
+... Do you have a website page setup for module documentation?
+... Do you have a contact process documented for any issues?
+... 
+
 TBC
 
 # Voltage Module Designer
@@ -31,15 +35,21 @@ TBC
 
 .. todo: Variations, Presets
 
+
 ## Functionality
 
-... Does your module do what it is meant to do?\
+... Does your module do what it is meant to do?
 ... Jack connect, disconnect
+... Are there any unexpected glitches in your sound playback. (Try not to kill user's speakers!)
+
+.. todo: Do you deal with poly voice count changes gracefully?
+.. todo: Do you deal with tempo changes
 
 ## Performance
 
 ... Does your module melt your computer when fully connected?
 ... Does your module consume CPU when bypassed?
+... Can you adjust GUI performance levels to decrease the CPU overhead?
 
 ## Memory handling
 
