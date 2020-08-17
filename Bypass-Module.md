@@ -1,6 +1,8 @@
 
 This module shows how to setup and implement a bypassed module.
 
+![An image of the Bypass Module](images/BypassModule/BypassModule.jpg)
+
 ## Configuring bypass in a Voltage Module
 
 To configure a module to be bypassable, the "Can be Bypassed" property should be checked in the module properties in VMD.
