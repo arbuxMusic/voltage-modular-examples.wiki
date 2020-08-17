@@ -16,7 +16,8 @@ The Cherry Audio web documentation is provided by [Voltage Module Designer Docum
 
 |Example|Description|
 |-------|-----------|
-|[[ComponentEventExplorer]]|Allows you to event events firing on controls in realtime. Will help you better understand event lifecycles|
+|[[BypassModule]]|Sample code for how to manage the Bypass Module functionality in Voltage Modular 2|
+|[[ComponentEventExplorer]]|Allows you to explore events firing on controls in realtime. Will help you better understand event lifecycles|
 |[[Custom Cursor]]|Shows you how to show a custom cursor when moving your mouse over a control|
 |[[File, Drag and Drop]]|Allow Drag & Drop, File Open and File Save functionality in your module|
 |[[GetBinaryResourceImage]]|Load in an image using the VoltageModule's GetBinaryResource method for display on a canvas|
