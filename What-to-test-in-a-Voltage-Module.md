@@ -35,6 +35,8 @@ TBC
 
 .. todo: Variations, Presets
 
+|:black_square_button:|File management   |Does each control respond to file open/save/drag drop events?||
+
 
 ## Functionality
 
