@@ -11,7 +11,7 @@ To view the examples, clone the repository to your local machine and review the 
 The examples will need [Voltage Module Designer](https://cherryaudio.com/voltage-module-designer) to be installed. At the time of writing, the Personal license is free for development and personal use of modules whereas to sell modules you'll need to purchase the Commercial License - also available at the [Cherry Audio](https://cherryaudio.com/) site.
 
 The Cherry Audio web documentation is provided by [Voltage Module Designer Documentation](https://docs.cherryaudio.com/voltage-module-designer/theory-of-operation). Take a look to be across the basic theory & control setup prior to trying out these examples.
-If you have Voltage Module Designer in your Cherry Audio account, you can get to the Cherry Audio VMD store by:
+If you have Voltage Module Designer in your Cherry Audio account, you can get to the Cherry Audio VMD developer kit:
 - Log in to the [Cherry Audio store](https://store.cherryaudio.com/)
 - Go to the [Cherry Audio Store settings](https://store.cherryaudio.com/my/settings/profile)
 - Select [Orders & Demos](https://store.cherryaudio.com/my/settings/orders-demos)
