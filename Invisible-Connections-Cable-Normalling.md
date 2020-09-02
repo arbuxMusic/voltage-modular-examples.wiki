@@ -1,7 +1,7 @@
 The Invisible Connections/Cable Normalling module shows you how to pick up values from Jacks on the IO panel if you don't have a jack connected to one of your module's inputs.
 This simplifies the use of your module for users - particularly if you are developing instruments. 
 
-![An image of the Invisible Connections Cable Normalling Module](images/Invisible Connections Cable Normalling/Invisible Connections Cable Normalling.jpg)
+![An image of the Invisible Connections Cable Normalling Module](images/InvisibleConnectionsCableNormalling/InvisibleConnectionsCableNormalling.jpg)
 
 ## Functionality
 
