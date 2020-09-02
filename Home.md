@@ -14,6 +14,7 @@ This repo provides additional example sample modules for use in [Cherry Audio's]
 |[[Custom Cursor]]|Shows you how to show a custom cursor when moving your mouse over a control|
 |[[File, Drag and Drop]]|Allow Drag & Drop, File Open and File Save functionality in your module|
 |[[GetBinaryResourceImage]]|Load in an image using the VoltageModule's GetBinaryResource method for display on a canvas|
+|[[Invisible Connections Cable Normalling]]|Show how to pick up values from the IO Panel if cables aren't connected|
 |[[ShowDropDownMenu]]|Enable right-click drop down menus in your module|
 
 
